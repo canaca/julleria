@@ -1,0 +1,40 @@
+Emerald formation photos ("How emeralds form" animation on the Collection page)
+All from Wikimedia Commons. Resized to max 1200 px for web use.
+
+01-black-shale.jpg
+  Title: Black shale (Ohio Shale, Upper Devonian; Lazarus Run, Delaware County, Ohio, USA) 1
+  Author: James St. John
+  License: CC BY 2.0 - https://creativecommons.org/licenses/by/2.0/
+  File page: https://commons.wikimedia.org/wiki/File:Black_shale_(Ohio_Shale,_Upper_Devonian;_Lazarus_Run,_Delaware_County,_Ohio,_USA)_1.jpg
+
+02-emerald-in-matrix-muzo.jpg
+  Title: (Muzo) Emerald crystal in its matrix (Muzo Mine, Colombia)
+  Author: Didier Descouens
+  License: CC BY-SA 3.0 - https://creativecommons.org/licenses/by-sa/3.0/
+  File page: https://commons.wikimedia.org/wiki/File:(Muzo)_Emerald_crystal_in_its_matrix.jpg
+
+03-emerald-calcite-muzo.jpg
+  Title: Beryl, calcite (beryl var. emerald, calcite: Muzo Mine, Mun. de Muzo, Vasquez-Yacopi Mining District, Boyaca Department, Colombia; crystal 15 mm)
+  Author: Gery PARENT
+  License: Public domain (author released own work, PD-self)
+  File page: https://commons.wikimedia.org/wiki/File:Beryl,_calcite.jpg
+  Locality check (Dec 16, 2026): the Commons file page description names the Muzo Mine,
+  Boyaca, Colombia, and the file is in "Category:Minerals of the Muzo Mine". Kept as is.
+
+04-rough-emerald-crystal-calcite.jpg
+  Title: Beryl var. emeraude sur gangue (Muzo Mine Boyaca - Colombie) 3
+  Author: Parent Gery
+  License: Public domain (author released own work, PD-self)
+  File page: https://commons.wikimedia.org/wiki/File:B%C3%A9ryl_var._%C3%A9meraude_sur_gangue_(Muzo_Mine_Boyaca_-_Colombie)_3.jpg
+
+05-beryl-crystals-muzo.jpg
+  Title: Beryl 13 (beryl var. emerald, Muzo Mine, Colombia)
+  Author: Gery PARENT
+  License: Public domain (author released own work, PD-self)
+  File page: https://commons.wikimedia.org/wiki/File:Beryl_13.jpg
+
+06-cut-emerald.jpg
+  Title: Cut Emerald
+  Author: Gaumania
+  License: CC0 1.0 - https://creativecommons.org/publicdomain/zero/1.0/
+  File page: https://commons.wikimedia.org/wiki/File:Cut_Emerald.jpg
